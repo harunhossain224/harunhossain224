@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi there, I'm Md. Harun or Roshid (Harun SEO) 👋
 
-<!--
-**harunhossain224/harunhossain224** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[![Website](https://img.shields.io/badge/Official_Website-harunseo.com-092328?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.harunseo.com)
+[![Role](https://img.shields.io/badge/Role-Senior_SEO_Specialist-2A835F?style=for-the-badge)](https://www.harunseo.com/about)
+[![Agency](https://img.shields.io/badge/Agency-ScaleUP_Ads_Agency-12544F?style=for-the-badge)](https://www.harunseo.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Connect-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/8801972835738)
 
-Here are some ideas to get you started:
+Senior Technical SEO Specialist & Executive at **ScaleUP Ads Agency** with 5+ years of practical experience driving compounding organic search visibility, technical web performance, and sustainable business revenue across Bangladesh and global markets.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🌐 Explore My Official SEO Platform
+
+- 🚀 **Main Website:** [Md. Harun or Roshid — Top-Ranked SEO Expert in Bangladesh (Harun SEO)](https://www.harunseo.com)
+- 👤 **Professional Biography:** [About Md. Harun or Roshid | Credentials & Experience](https://www.harunseo.com/about)
+- 📝 **SEO Publication Hub:** [Harun SEO Blog & Data-Driven Industry Insights](https://www.harunseo.com/blog)
+- 🔍 **Free Site Review:** [Complimentary Manual Technical SEO Audit](https://www.harunseo.com/#audit-form)
+
+---
+
+### 📚 Published SEO Guides & Blueprints
+
+1. 🛠️ **[Complete Technical SEO Audit Checklist: Fix Crawl Errors & Indexing Issues](https://www.harunseo.com/blog/technical-seo-audit-checklist-fix-crawl-errors)**
+2. 🔗 **[Ethical White-Hat Link Building: How to Acquire High-DA Authority Backlinks](https://www.harunseo.com/blog/white-hat-link-building-strategies-high-da-backlinks)**
+3. 🎯 **[Keyword Search Intent Mastery: Converting Traffic into High-Paying Leads](https://www.harunseo.com/blog/keyword-intent-optimization-organic-leads)**
+4. 📍 **[Local SEO Mastery: Dominate Google 3-Pack & Local Maps in 2026](https://www.harunseo.com/blog/local-seo-mastery-dominate-google-maps-local-pack)**
+
+---
+
+### 💼 Core SEO Specializations
+
+- **Technical SEO:** Core Web Vitals, Crawl Budget Optimization, Indexing Trap Remediation, XML Sitemaps, Structured Data Schema (ProfessionalService, FAQPage, BlogPosting).
+- **Generative Engine Optimization (GEO):** LLM brand citations, semantic entities, and entity mapping for ChatGPT, Perplexity, and Google Gemini.
+- **Topical Authority:** Content hubs, semantic clusters, keyword intent architecture, and holistic on-page tuning.
+- **Ethical Link Building:** High-DA digital PR, editorial guest posting, niche citations, and zero-PBN compliance.
+
+---
+
+### 📬 Connect With Me
+
+- 🌐 Website: [https://www.harunseo.com](https://www.harunseo.com)
+- 📧 Email: [harunsha197@gmail.com](mailto:harunsha197@gmail.com)
+- 📱 WhatsApp: [+880 1972-835738](https://wa.me/8801972835738)
+- 📍 Location: Dhaka, Bangladesh

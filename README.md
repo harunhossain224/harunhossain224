@@ -24,14 +24,15 @@ Senior Technical SEO Specialist & Executive at **ScaleUP Ads Agency** with 5+ ye
 2. 🔗 **[Ethical White-Hat Link Building: How to Acquire High-DA Authority Backlinks](https://www.harunseo.com/blog/white-hat-link-building-strategies-high-da-backlinks)**
 3. 🎯 **[Keyword Search Intent Mastery: Converting Traffic into High-Paying Leads](https://www.harunseo.com/blog/keyword-intent-optimization-organic-leads)**
 4. 📍 **[Local SEO Mastery: Dominate Google 3-Pack & Local Maps in 2026](https://www.harunseo.com/blog/local-seo-mastery-dominate-google-maps-local-pack)**
+5. 📝 **[Mastering On-Page SEO in 2026: Complete Checklist for Google #1 Rankings](https://www.harunseo.com/blog/mastering-on-page-seo-checklist-google-rankings)**
 
 ---
 
 ### 💼 Core SEO Specializations
 
+- **On-Page & Semantic SEO:** Heading hierarchy (H1-H3), Title/Meta optimization, NLP entity clustering, TF-IDF modeling, and internal PageRank distribution.
 - **Technical SEO:** Core Web Vitals, Crawl Budget Optimization, Indexing Trap Remediation, XML Sitemaps, Structured Data Schema (ProfessionalService, FAQPage, BlogPosting).
 - **Generative Engine Optimization (GEO):** LLM brand citations, semantic entities, and entity mapping for ChatGPT, Perplexity, and Google Gemini.
-- **Topical Authority:** Content hubs, semantic clusters, keyword intent architecture, and holistic on-page tuning.
 - **Ethical Link Building:** High-DA digital PR, editorial guest posting, niche citations, and zero-PBN compliance.
 
 ---

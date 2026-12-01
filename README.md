@@ -25,6 +25,10 @@ Senior Technical SEO Specialist & Executive at **ScaleUP Ads Agency** with 5+ ye
 3. 🎯 **[Keyword Search Intent Mastery: Converting Traffic into High-Paying Leads](https://www.harunseo.com/blog/keyword-intent-optimization-organic-leads)**
 4. 📍 **[Local SEO Mastery: Dominate Google 3-Pack & Local Maps in 2026](https://www.harunseo.com/blog/local-seo-mastery-dominate-google-maps-local-pack)**
 5. 📝 **[Mastering On-Page SEO in 2026: Complete Checklist for Google #1 Rankings](https://www.harunseo.com/blog/mastering-on-page-seo-checklist-google-rankings)**
+6. 🏆 **[Best SEO Expert in Bangladesh: Services & Growth](https://www.harunseo.com/blog/best-seo-expert-in-bangladesh-services-pricing)**
+7. 🤖 **[GEO Guide: Rank on ChatGPT & Google AI Overviews](https://www.harunseo.com/blog/generative-engine-optimization-geo-chatgpt-ai-overviews)**
+8. 🔧 **[Fix Discovered Currently Not Indexed in GSC Fast](https://www.harunseo.com/blog/fix-discovered-currently-not-indexed-gsc-errors)**
+9. 🛒 **[Shopify & WordPress E-Commerce SEO Audit Guide](https://www.harunseo.com/blog/shopify-wordpress-ecommerce-technical-seo-guide)**
 
 ---
 
